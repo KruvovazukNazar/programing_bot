@@ -13,4 +13,9 @@ async def echo(m: types.Message):
     await m.copy_to(m.chat.id)
 
 
-asyncio.run(dp.start_polling(Bot(os.getenv("BOT_TOKEN"))))
+async def main():
+    await dp.start_polling(Bot(os.getenv("BOT_TOKEN")))
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
